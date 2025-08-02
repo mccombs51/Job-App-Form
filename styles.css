@@ -1,0 +1,211 @@
+/* My Original Code */
+/* * {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+}
+
+.container-align {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.container {
+  background-color: rgba(239, 239, 238, 0.126);
+  width: 100%;
+  padding: 3rem 1rem 0rem;
+  margin: auto;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 10px rgba(147, 143, 143, 0.51);
+}
+
+.container h1 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.container .form-flex {
+  display: flex;
+  flex-direction: column;
+}
+
+.container .form-flex label {
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+.container .form-flex input,
+.container .form-flex select,
+.container .form-flex .radio-group,
+.container .form-flex textarea {
+  padding: 0.7rem;
+  margin-bottom: 1rem;
+  border: 1.5px solid red;
+  border-radius: 0.3rem;
+  outline: none;
+}
+
+.container .form-flex input:valid,
+.container .form-flex select:valid,
+.container .form-flex textarea:valid {
+  border-color: rgb(0, 128, 0);
+}
+
+.container .form-flex .radio-group {
+  border-color: lightgray;
+  border-radius: 0;
+}
+
+.container .form-flex .radio-group input {
+  height: 1.5rem;
+  width: 1.5rem;
+}
+
+.container .form-flex .radio-group label {
+  font-weight: normal;
+  margin: auto;
+  margin-left: 0.5rem;
+  margin-right: 1rem;
+}
+
+.container .form-flex textarea {
+  height: 6rem;
+}
+
+.container .form-flex .submit {
+  border: none;
+  background-color: rgb(0, 128, 0);
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 500;
+  padding: 0.6rem;
+}
+
+.container .form-flex .submit:hover {
+  opacity: 0.9;
+  cursor: pointer;
+} */
+
+/* Modified for FCC Platform */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Arial", sans-serif;
+}
+
+.container-align {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.container {
+  background-color: rgba(239, 239, 238, 0.126);
+  width: 100%;
+  padding: 3rem 1rem 0rem;
+  margin: auto;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 10px rgba(147, 143, 143, 0.51);
+}
+
+.container h1 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.container .form-flex {
+  display: flex;
+  flex-direction: column;
+}
+
+.container .form-flex label {
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+input:first-of-type {
+  border-color: blue;
+}
+
+input,
+select,
+.radio-group,
+textarea,
+button {
+  padding: 0.7rem;
+  margin-bottom: 1rem;
+  border: 1.5px solid black;
+  border-radius: 0.3rem;
+  outline: none;
+}
+
+input:valid,
+select:valid,
+textarea:valid {
+  border-color: green;
+}
+
+input:invalid,
+select:invalid,
+textarea:invalid {
+  border-color: red;
+}
+
+input:focus,
+textarea:focus {
+  border-color: rgb(0, 0, 0);
+}
+
+.radio-group {
+  border-color: lightgray;
+  border-radius: 0;
+}
+
+.radio-group input {
+  height: 1.5rem;
+  width: 1.5rem;
+}
+
+.radio-group input[type="radio"]:checked {
+  border-color: rgb(0, 128, 0);
+  background-color: rgb(0, 128, 0);
+  box-shadow: 0 0 3px rgb(0, 128, 0);
+}
+
+.radio-group input[type="radio"]:checked + label {
+  color: rgb(0, 128, 0);
+}
+
+.radio-group label {
+  font-weight: normal;
+  margin: auto;
+  margin-left: 0.5rem;
+  margin-right: 1rem;
+}
+
+textarea {
+  height: 6rem;
+}
+
+button {
+  border: none;
+  background-color: rgb(0, 128, 0);
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 500;
+  padding: 0.6rem;
+}
+
+button:hover {
+  background-color: rgb(1, 52, 1);
+  cursor: pointer;
+}
